@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-25T23:58:13.227724+00:00",
+  "updated": "2026-12-26T05:49:37.667491+00:00",
   "posts": [
+    {
+      "url": "https://bsky.app/profile/did:plc:xwqgusybtrpm67tcwqdfmzvy/post/3n5k4lncl4z25",
+      "text": "Director Robert Eggers' unrelentingly bleak film Werwulf is as dark and disturbing as you could get from a Hollywood horror film.\n\nOur review: bit.ly/4fTTdVv",
+      "author": "IGN",
+      "handle": "ign.com",
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:xwqgusybtrpm67tcwqdfmzvy/bafkreifjtza52etlgjuek5iuqwi7j7izlxuanffvizj2ry5s5g4dbh47ju",
+      "label": "REPORTED",
+      "language": "en",
+      "published": "2026-12-26T03:00:05Z",
+      "platform": "Bluesky"
+    },
     {
       "url": "https://bsky.app/profile/did:plc:ft4gwdn3b552cg4eidqfz7gm/post/3n5jp6sghr32y",
       "text": "The Pitt, A Knight of the Seven Kingdoms, and Widow's Bay compete for Best TV Episode at the 2026 Screen Awards.",
@@ -868,17 +879,6 @@
       "label": "REPORTED",
       "language": "en",
       "published": "2026-12-23T18:01:02.179880845Z",
-      "platform": "Bluesky"
-    },
-    {
-      "url": "https://bsky.app/profile/did:plc:xwqgusybtrpm67tcwqdfmzvy/post/3n5e3wclyc225",
-      "text": "With GTA 6 becoming the latest game to earn a 10/10 from IGN, here's a look back at all the other modern games we deemed to be masterpieces!\n\nCheck out our IGN Playlist of every game: bit.ly/4DnLTvw",
-      "author": "IGN",
-      "handle": "ign.com",
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:xwqgusybtrpm67tcwqdfmzvy/bafkreifjtza52etlgjuek5iuqwi7j7izlxuanffvizj2ry5s5g4dbh47ju",
-      "label": "REPORTED",
-      "language": "en",
-      "published": "2026-12-23T17:32:11.038Z",
       "platform": "Bluesky"
     }
   ]
