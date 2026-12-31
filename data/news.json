@@ -1,7 +1,398 @@
 {
-  "updated": "2026-12-31T09:22:56.634028Z",
+  "updated": "2026-12-31T17:53:03.790853Z",
   "article_count": 240,
   "articles": [
+    {
+      "title": "Black Panther 3 Will Introduce a New Villain to the MCU, But Which One?",
+      "url": "https://comicbook.com/movies/news/black-panther-3-will-introduce-a-new-villain-to-the-mcu-but-which-one/",
+      "source": "ComicBook.com",
+      "category": "Comics",
+      "summary": "Black Panther 3 is gearing up to film next year ahead of a 2028 premiere, and it’s poised to bring a new villain to the MCU. This past summer at San Diego Comic-Con, Marvel Studios confirmed that not only would the third movie from Ryan Coogler arriv",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2025/08/TChallas-Black-Panther-about-to-launch-from-the-ship-in-Black-Panther.jpg?w=1056",
+      "published": "2026-12-31T17:52:37Z"
+    },
+    {
+      "title": "My Hero Academia’s Creator Has Officially Delivered 2026’s No. 1 One-Shot Manga",
+      "url": "https://comicbook.com/anime/news/my-hero-academias-creator-has-officially-delivered-2026s-no-1-one-shot-manga/",
+      "source": "ComicBook.com",
+      "category": "Manga",
+      "summary": "Courtesy of Shueisha MANGA Plus’s 2026 Highlights reveal that My Hero Academia creator Kohei Horikoshi’s new one-shot is the No. 1 release of the year. 2026 was a great year for My Hero Academia, as the franchise expanded beyond the manga with an ada",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/08/My-Hero-Academia-Kohei-Horikoshi-Quit-Laughing-Shijima.jpg?w=1056",
+      "published": "2026-12-31T17:51:00Z"
+    },
+    {
+      "title": "5 Biggest Video Game Sales of 2026 & 1 Is a Near-Perfect Mario Bros Copy",
+      "url": "https://comicbook.com/collectibles/news/5-biggest-video-game-sales-of-2026-1-is-a-near-perfect-mario-bros-copy/",
+      "source": "ComicBook.com",
+      "category": "Comics",
+      "summary": "Courtesy of Nintendo When most people think about collectibles, they think about things like comic books or trading cards and they’re not wrong. 2026 was a huge year for both of those things with vintage comics breaking sales records — an Action Comi",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/05/NES-Super-Mario-Closeup-Key-Art.jpg?w=1056",
+      "published": "2026-12-31T17:28:00Z"
+    },
+    {
+      "title": "First Details on Next Halo Game Revealed",
+      "url": "https://comicbook.com/gaming/news/first-details-on-next-halo-game-revealed/",
+      "source": "ComicBook.com",
+      "category": "Comics",
+      "summary": "Officially, the next Halo game remains under wraps. Unofficially, details are beginning to emerge, thanks to job postings from the developer, Methodical Games. There are currently eight listings available, and the Lead Gameplay Designer role has a fe",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/07/Halo-2.jpg?w=1056",
+      "published": "2026-12-31T17:20:31Z"
+    },
+    {
+      "title": "Epic Games Store’s Final Free Game of 2026 Is Now Live, And It’s a Big One",
+      "url": "https://comicbook.com/gaming/news/epic-games-store-free-game-december-31-2026-payday-3/",
+      "source": "ComicBook.com",
+      "category": "Comics",
+      "summary": "The final free game of 2026 (and technically the first free game for 2027) is now live on the Epic Games Store. Since beginning its annual holiday promotion earlier this month, Epic has given out 15 games in total on its PC launcher for users to add ",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2024/10/dc849b0a-c05e-4f01-8939-07600addc8c8.png?w=1056",
+      "published": "2026-12-31T17:04:36Z"
+    },
+    {
+      "title": "2026 was meant to be the year of Linux, but I reckon 2027 will be the year Windows gets its mojo back",
+      "url": "https://www.pcgamer.com/software/operating-systems/2026-was-meant-to-be-the-year-of-linux-but-i-reckon-2027-will-be-the-year-windows-gets-its-mojo-back/",
+      "source": "PC Gamer",
+      "category": "Games",
+      "summary": "We haven't seen the mass migration to Linux that many expected.",
+      "image": "https://cdn.mos.cms.futurecdn.net/SZsaZrupAFLJZRSMu8Ado6-1920-80.jpg",
+      "published": "2026-12-31T17:00:00Z"
+    },
+    {
+      "title": "Rock Band Unison Square Garden Returns From Hiatus With March Concerts",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-31/rock-band-unison-square-garden-returns-from-hiatus-with-march-concerts/.245362",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "summary": "Vocalist/guitarist Kosuke Saito, bass guitarist Tomoya Tabuchi perform without drummer Takao Suzuki",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gK6/cms/news.9/236845/unison-square-garden.jpg",
+      "published": "2026-12-31T16:56:36Z",
+      "image_source": "Anime News Network"
+    },
+    {
+      "title": "New Avengers: Doomsday Photo Reveals 1 of Marvel’s Most Powerful Heroes Got a Secret Costume Change",
+      "url": "https://comicbook.com/movies/news/new-avengers-doomsday-photo-reveals-1-of-marvels-most-powerful-heroes-got-a-secret-costume-change/",
+      "source": "ComicBook.com",
+      "category": "Comics",
+      "summary": "A new photo from the filming of Avengers: Doomsday reveals a surprising change for Captain Marvel. One of the biggest twists revealed at the end of the movie, which we now know was seeded in some post-credits scenes, is that Doom was collecting some ",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/4DX-Avengers-Doomsday-doctor-doom.jpg?w=1056",
+      "published": "2026-12-31T16:47:26Z"
+    },
+    {
+      "title": "This Marvel Disney+ Hero Needs to Show Up Before the MCU’s Next Big Team-Up",
+      "url": "https://comicbook.com/movies/feature/this-marvel-disney-hero-needs-to-show-up-before-the-mcus-next-big-team-up/",
+      "source": "ComicBook.com",
+      "category": "Comics",
+      "summary": "Image courtesy of Marvel Television As expected, Avengers: Doomsday left the MCU in a very different shape than when the film started. With the impending collapse of the multiverse, the movie was always going to look back at Marvel’s cinematic histor",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/05/May-Calamawy-as-Layla-El-Faouly-aka-Scarlet-Scarab-in-Moon-Knight.jpg?w=1056",
+      "published": "2026-12-31T16:45:00Z"
+    },
+    {
+      "title": "The Top New Manga of 2026 Has Been Officially Crowned",
+      "url": "https://comicbook.com/anime/news/the-top-new-manga-of-2026-has-been-officially-crowned/",
+      "source": "ComicBook.com",
+      "category": "Manga",
+      "summary": "Image courtesy of Shueisha Shueisha’s Manga Plus is closing out 2026 by unveiling its annual highlights, including the top new manga of the year. Since 2024, the platform has marked the end of each year by looking back at its biggest milestones and s",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Bartlet-Fairy-Basslet-by-Norihiro-Yagi.jpg?w=1056",
+      "published": "2026-12-31T16:44:00Z"
+    },
+    {
+      "title": "Frieren, BokuYaba, My Hero Academia, Demon Slayer and More Celebrate New Year 2027 With Anime and Manga Illustrations",
+      "url": "https://animecorner.me/anime-manga-new-year-2027-illustrations/",
+      "source": "Anime Corner",
+      "category": "Anime",
+      "summary": "Anime studios, manga artists and series including Frieren, My Hero Academia and Demon Slayer welcome 2027 with New Year’s illustrations.",
+      "image": "",
+      "published": "2026-12-31T16:24:01Z"
+    },
+    {
+      "title": "Marvel Fans Demand Scarlett Johansson’s MCU Return After Viral Doomsday Video",
+      "url": "https://comicbook.com/movies/news/marvel-fans-demand-scarlett-johanssons-mcu-return-after-viral-doomsday-video/",
+      "source": "ComicBook.com",
+      "category": "Comics",
+      "summary": "Marvel Studios Avengers: Doomsday may be filled with Marvel characters we know and love, but it was also missing some iconic faces who won’t be part of the franchise anymore. One the biggest empty seats belongs to Scarlett Johansson, whose character ",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/09/endgame-black-widow.jpg?w=1056",
+      "published": "2026-12-31T16:11:52Z"
+    },
+    {
+      "title": "Fortnite’s Newest Season Is Now Considered the Worst in the Game’s History by Fans",
+      "url": "https://comicbook.com/gaming/news/fortnite-infinite-worst-season/",
+      "source": "ComicBook.com",
+      "category": "Comics",
+      "summary": "Fortnite Infinite has been voted the worst season in the game’s history, dethroning the game’s most unpopular past seasons less than two months after its launch. Fortnite‘s newest season was hyped up by Epic Games as a major overhaul to the game’s id",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Fortnite-Thor.jpg?w=1056",
+      "published": "2026-12-31T16:09:51Z"
+    },
+    {
+      "title": "The Vision Is a Rip-Off of DC Comics’ Greatest Android (So Where’s His Tom King Series?)",
+      "url": "https://comicbook.com/comics/review/the-vision-is-a-rip-off-of-dc-comics-greatest-android-so-wheres-his-tom-king-series/",
+      "source": "ComicBook.com",
+      "category": "Comics",
+      "summary": "Image Courtesy of DC Comics One of the great things about the MCU’s success is that I can talk about the Vision, and people finally know who I’m talking about. The synthezoid Avenger has always been one of my favorites; he was the one I used the most",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Red-Tornado-and-the-Tornados.jpg?w=1056",
+      "published": "2026-12-31T16:05:00Z"
+    },
+    {
+      "title": "Marvel Rivals Releases December 31st Update With Patch Notes",
+      "url": "https://comicbook.com/gaming/news/marvel-rivals-update-december-31-patch-notes/",
+      "source": "ComicBook.com",
+      "category": "Comics",
+      "summary": "It might be the final day of the year, but that hasn’t stopped Marvel Rivals from getting one last update before 2026 comes to a close. At this point, most Marvel Rivals players are looking forward to the imminent arrival of Doctor Doom, who will fin",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Marvel-Rivals.jpg?w=1056",
+      "published": "2026-12-31T16:00:54Z"
+    },
+    {
+      "title": "STALKER 2 Reveals First Tease of New Expansion Coming in 2027",
+      "url": "https://comicbook.com/gaming/news/stalker-2-reveals-first-tease-of-new-expansion-coming-in-2027/",
+      "source": "ComicBook.com",
+      "category": "Comics",
+      "summary": "GSC Game World has offered STALKER 2: Heart of Chornobyl fans their first glimpse of what comes next and, as before, is keeping details close to its chest. The studio delivered a new five-minute video that gives players little action or explanation, ",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2025/11/Stalker-2.jpg?w=1056",
+      "published": "2026-12-31T15:57:55Z"
+    },
+    {
+      "title": "Why GTA 6 Players Believe Rockstar Will Soon Add an Options Toggle to Reduce the Vignette Effect",
+      "url": "https://www.ign.com/articles/toggle-reduce-gta-6-vignette-effect",
+      "source": "IGN",
+      "category": "Games",
+      "summary": "The vignette effect in GTA 6 has been one of the most controversial design decisions Rockstar made with its open-world crime sequel. Thankfully, according to dataminers, we could soon be able to reduce its potency.",
+      "image": "https://assets-prd.ignimgs.com/2026/12/31/ultimate-edition-safehouse-vehicles-03-1798731542162.jpg",
+      "published": "2026-12-31T15:39:26Z"
+    },
+    {
+      "title": "Netflix’s First 2027 Exclusive Anime Reveals Big Plans for January Premiere – Watch Trailer",
+      "url": "https://comicbook.com/anime/news/netflixs-first-2027-exclusive-anime-reveals-big-plans-for-january-premiere-watch-trailer/",
+      "source": "ComicBook.com",
+      "category": "Anime",
+      "summary": "As 2027 brings a new season, Netflix is gearing up with exclusive streaming rights for many anime, and one of the first exclusives just revealed big plans for its debut. Releasing on January 6, 2027, Bride of the Barrier Master will stream on Netflix",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Bride-of-the-Barrier-Master-Netflix-premiere.jpg?w=1056",
+      "published": "2026-12-31T15:32:00Z"
+    },
+    {
+      "title": "5 2027 Movie Anniversaries That Will Make You Feel Old",
+      "url": "https://comicbook.com/movies/list/5-2027-movie-anniversaries-that-will-make-you-feel-old/",
+      "source": "ComicBook.com",
+      "category": "Film",
+      "summary": "Every year is an anniversary year for something, but 2027 will wind up featuring some major movie moments, including these five anniversaries that feel like they shouldn’t be here yet. Some of the most iconic movies of all time have hit new milestone",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2025/08/Tom-Holland-as-Peter-Parker-in-Spider-Man-Homecoming.jpg?w=1056",
+      "published": "2026-12-31T15:24:00Z"
+    },
+    {
+      "title": "Cyclops’ Comics-Accurate Doomsday Costume Broke An MCU Trend & It Worked",
+      "url": "https://comicbook.com/movies/news/cyclops-comics-accurate-doomsday-costume-broke-an-mcu-trend-it-worked/",
+      "source": "ComicBook.com",
+      "category": "Comics",
+      "summary": "James Marsden as Cyclops from Avengers: Doomsday set. (Marvel Studios) The designs for the heroes and villains of the Marvel Cinematic Universe usually go through months of revisions to get them just where the powers-that-be like them. In some cases,",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/cccc.jpg?w=1056",
+      "published": "2026-12-31T15:10:23Z"
+    },
+    {
+      "title": "My Friend Died Before GTA 6. Now I’m Playing for Both of Us",
+      "url": "https://www.ign.com/articles/my-friend-died-before-gta-6-now-im-playing-for-both-of-us",
+      "source": "IGN",
+      "category": "Games",
+      "summary": "The wait for GTA 6 was too long for some. Three months after my friend died, I'm playing Rockstar's much-anticipated game for the both of us.",
+      "image": "https://assets-prd.ignimgs.com/2026/12/28/gta6-rip-1798465769276.jpg",
+      "published": "2026-12-31T15:00:00Z"
+    },
+    {
+      "title": "'Jack-of-All-Trades, Party of None' Anime's 2nd Season Debuts in July 2027",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-31/jack-of-all-trades-party-of-none-anime-2nd-season-debuts-in-july-2027/.245357",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "summary": "Teaser visual, returning staff revealed",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gPJ/cms/news.10/245357/jack-s2-teaser.jpg",
+      "published": "2026-12-31T15:00:00Z",
+      "image_source": "Anime News Network"
+    },
+    {
+      "title": "PC Gamer indie fanatic Jody Macgregor's top 10 games of 2026",
+      "url": "https://www.pcgamer.com/games/pc-gamer-indie-fanatic-jody-macgregors-top-10-games-of-2026/",
+      "source": "PC Gamer",
+      "category": "Games",
+      "summary": "We do the weird stuff.",
+      "image": "https://cdn.mos.cms.futurecdn.net/x6EatFWmjAmi5DqFQcQDQG-1920-80.jpg",
+      "published": "2026-12-31T14:55:00Z"
+    },
+    {
+      "title": "Fate/Extra Record Game Unveils Opening Sequence, Theme Song",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-31/fate-extra-record-game-unveils-opening-sequence-theme-song/.245359",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "summary": "1st of 3 Fate/EXTRA Record: Kishinami Hakuno wa Wakarsetai anime shorts also streamed",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH0/youtube/dgvKeSUqOSQ.jpg",
+      "published": "2026-12-31T14:45:36Z",
+      "image_source": "Anime News Network"
+    },
+    {
+      "title": "Nintendo Insider Gives Update on New 3D Mario Switch 2 Game",
+      "url": "https://comicbook.com/gaming/news/super-mario-3d-new-nintendo-switch-2-game-2027/",
+      "source": "ComicBook.com",
+      "category": "Comics",
+      "summary": "A Nintendo insider has provided a new update on the long-awaited next 3D Mario game. It has been nearly a decade since Nintendo released the last 3D Mario game. That game was Super Mario Odyssey, which was a launch-year game for the Nintendo Switch i",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/m-a-r-i-o.png?w=1056",
+      "published": "2026-12-31T14:40:56Z"
+    },
+    {
+      "title": "5 Movies You Probably Didn’t Know Were Based on Comic Books",
+      "url": "https://comicbook.com/movies/list/5-movies-you-probably-didnt-know-were-based-on-comic-books/",
+      "source": "ComicBook.com",
+      "category": "Comics",
+      "summary": "Image Courtesy of Netflix Some of the best comic book movies ever made don’t have a single superhero in them. Hollywood has been mining the shelves of comic book stores for all kinds of stories for decades, even if Marvel and DC have dominated the bo",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2025/10/Extraction-2-Chris-Hemsworth.jpg?w=1056",
+      "published": "2026-12-31T14:40:00Z"
+    },
+    {
+      "title": "GTA 6 Has a New Infinite Money Glitch That Involves Hot Dogs – Here’s How You Do It",
+      "url": "https://comicbook.com/gaming/news/gta-6-has-a-new-infinite-money-glitch-that-involves-hot-dogs-heres-how-you-do-it/",
+      "source": "ComicBook.com",
+      "category": "Comics",
+      "summary": "Grand Theft Auto 6 players have discovered yet another way to make a fortune, and this time, all it takes is two hot dogs and a bag full of stolen valuables. The latest money glitch lets players repeatedly increase the value of their stash bags, pote",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2025/11/Grand-Theft-Auto-6-1.png?w=1056",
+      "published": "2026-12-31T14:30:00Z"
+    },
+    {
+      "title": "Review: Ave Mujica Prima Aurora Movie Was More Than Just \"Could've Been an Email\"",
+      "url": "https://animecorner.me/review-ave-mujica-prima-aurora-movie-was-more-than-just-couldve-been-an-email/",
+      "source": "Anime Corner",
+      "category": "Anime",
+      "summary": "Ave Mujica prima aurora anime movie was more than just something that could've been…",
+      "image": "",
+      "published": "2026-12-31T14:26:36Z"
+    },
+    {
+      "title": "5 Characters Who Made Doctor Doom Seem More Human, Including 1 Who He Gave Up Everything For",
+      "url": "https://comicbook.com/comics/list/5-characters-who-made-doctor-doom-seem-more-human-including-1-who-he-gave-up-everything-for/",
+      "source": "ComicBook.com",
+      "category": "Comics",
+      "summary": "Image Courtesy of Marvel Comics Doctor Doom is one of the most arrogant characters in Marvel Comics history, and he has respect for almost no one but himself. Throughout his time in comic books, Doctor Doom has conquered the world and created his own",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2025/10/Doctor-Doom-in-One-World-Under-Doom.jpg?w=1056",
+      "published": "2026-12-31T13:59:00Z"
+    },
+    {
+      "title": "Monogatari Series Announces New Yoimonogatari: Mayoi Snail Episode With Teaser Trailer",
+      "url": "https://animecorner.me/monogatari-series-new-anime-episode-after-karen-ogre/",
+      "source": "Anime Corner",
+      "category": "Anime",
+      "summary": "Aniplex revealed the first teaser for Yoimonogatari: Mayoi Snail following the New Year’s Eve broadcast of Karen Ogre.",
+      "image": "",
+      "published": "2026-12-31T13:21:18Z"
+    },
+    {
+      "title": "Avengers: Doomsday’s Biggest Missed Opportunity Would’ve Solved Some of the Movie’s Major Problems",
+      "url": "https://comicbook.com/movies/feature/avengers-doomsdays-biggest-missed-opportunity-wouldve-solved-some-of-the-movies-major-problems/",
+      "source": "ComicBook.com",
+      "category": "Film",
+      "summary": "Image Courtesy of Marvel Now that Avengers: Doomsday has been out for about a week, a clear picture can be painted about its reception. Many fans seemed to enjoy it while admitting it has many flaws, even as its Rotten Tomatoes score is the worst in ",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Kate-Bishop-in-Avengers-Doomsday.jpg?w=1056",
+      "published": "2026-12-31T13:17:00Z"
+    },
+    {
+      "title": "Explore Vale Sangora With IGN's The Blood of Dawnwalker Map and Guide",
+      "url": "https://www.ign.com/articles/explore-vale-sangora-with-igns-the-blood-of-dawnwalker-map-and-guide",
+      "source": "IGN",
+      "category": "Games",
+      "summary": "If you're spending your New Year playing The Blood of Dawnwalker, consider using IGN's comprehensive map and guide as a companion tool to your playthrough. Whether you're playing to experience the story or wanting to complete everything Vale Sangora ",
+      "image": "https://assets-prd.ignimgs.com/2026/12/30/the-blood-of-dawnwalker-ign-guide-map-1798663813134.jpg",
+      "published": "2026-12-31T13:00:00Z"
+    },
+    {
+      "title": "Monogatari Off & Monster Season Anime Gets New 'Yoimonogatari' Episode",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-31/monogatari-off-and-monster-season-anime-gets-new-yoimonogatari-episode/.245351",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "summary": "\"Yoimonogatari: Mayoi Snail\" unveils teaser trailer",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHA/cms/news.10/244241/monogatari-kv.png.jpg",
+      "published": "2026-12-31T13:00:00Z",
+      "image_source": "Anime News Network"
+    },
+    {
+      "title": "The Fragrant Flower Blooms With Dignity Manga to End in 2027",
+      "url": "https://animecorner.me/the-fragrant-flower-blooms-with-dignity-manga-to-end-in-2027/",
+      "source": "Anime Corner",
+      "category": "Manga",
+      "summary": "Saka Mikami confirmed that The Fragrant Flower Blooms with Dignity manga will end in 2027 in a year-end message to readers.",
+      "image": "",
+      "published": "2026-12-31T12:49:59Z"
+    },
+    {
+      "title": "5 Perfect Clint Eastwood Western Movies, And Where to Watch Them in 2026",
+      "url": "https://comicbook.com/movies/list/5-perfect-clint-eastwood-western-movies-and-where-to-watch-them-in-2026/",
+      "source": "ComicBook.com",
+      "category": "Comics",
+      "summary": "Most modern-day audiences are clueless when it comes to cinema history and the American Western. The genre undoubtedly reached its peak with Clint Eastwood. There were many greats before him (like John Wayne, just to name one), and there can still be",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/clint-eastwood-quote.jpg?w=1056",
+      "published": "2026-12-31T12:36:00Z"
+    },
+    {
+      "title": "What if the Emperor Actually Woke Up? We Asked 3 Warhammer 40,000 Lore Experts What That Might Look Like, and What Might Happen Next",
+      "url": "https://www.ign.com/articles/what-if-the-emperor-actually-woke-up-we-asked-3-warhammer-40000-lore-experts-what-that-might-look-like-and-what-might-happen-next",
+      "source": "IGN",
+      "category": "Games",
+      "summary": "Will the Emperor ever actually wake up? We asked three leading Warhammer 40,000 lore experts.",
+      "image": "https://assets-prd.ignimgs.com/2026/12/31/emperor-main-1798718313410.jpg",
+      "published": "2026-12-31T12:05:24Z"
+    },
+    {
+      "title": "PC Gamer Hardware Awards 2026: All the best hardware from what's been a tough year for PC gamers",
+      "url": "https://www.pcgamer.com/hardware/pc-gamer-hardware-awards-2026-all-the-best-hardware-from-whats-been-a-tough-year-for-pc-gamers/",
+      "source": "PC Gamer",
+      "category": "Games",
+      "summary": "There's no sugar-coating it, 2026 has been a tough one for PC gaming hardware and most especially PC gamers. But there have been some outstanding hardware releases over the past 12 months.",
+      "image": "https://cdn.mos.cms.futurecdn.net/cX9d7gHsx6BYt22XpFqbMA-1920-80.png",
+      "published": "2026-12-31T12:00:00Z"
+    },
+    {
+      "title": "2027 Could Be the Best Video Game Movie Year Ever Thanks to These 3 Films",
+      "url": "https://comicbook.com/movies/feature/2027-could-be-the-best-video-game-movie-year-ever-thanks-to-these-3-films/",
+      "source": "ComicBook.com",
+      "category": "Film",
+      "summary": "Video game movies have historically been a bit of a curse. It’s perhaps impossible to watch a video game movie without thinking, “How did they get away with that?” or even, “Where are the brain cells behind these decisions?” at some point. However, t",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/zerlda.jpg?w=1056",
+      "published": "2026-12-31T11:55:00Z"
+    },
+    {
+      "title": "3 Wild 80s TV Shows That Would Be Great In 2027 With One Big Change",
+      "url": "https://comicbook.com/tv-shows/list/3-wild-80s-tv-shows-that-would-be-great-in-2027-with-one-big-change/",
+      "source": "ComicBook.com",
+      "category": "Comics",
+      "summary": "We still come across the occasional show with a really out-there premise, but that kind of thing was already happening back in the 80s. Creativity is essential when coming up with a story, but sometimes you need to know when to hold back since the re",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/the-greatest-american-hero-tv-series.jpg?w=1056",
+      "published": "2026-12-31T11:15:00Z"
+    },
+    {
+      "title": "GTA 6 Kordell Actor Michael Jai White Clarifies Comments After Calling Gaming 'The Definition of Wasted Time'",
+      "url": "https://www.ign.com/articles/gta-6-kordell-actor-michael-jai-white-clarifies-video-games-waste-of-time",
+      "source": "IGN",
+      "category": "Games",
+      "summary": "Michael Jai White, the actor behind GTA 6 musclehead Kordell Grant, has clarified his recent statements where he called video games a waste of time.",
+      "image": "https://assets-prd.ignimgs.com/2026/12/28/etnve4new6dncgqs4eohwt-1798481412703.jpg",
+      "published": "2026-12-31T11:02:48Z"
+    },
+    {
+      "title": "Hollywood Keeps Rebooting Hellboy, but Guillermo del Toro Got It Right the First Time (& the Second)",
+      "url": "https://comicbook.com/movies/feature/hollywood-keeps-rebooting-hellboy-but-guillermo-del-toro-got-it-right-the-first-time-the-second/",
+      "source": "ComicBook.com",
+      "category": "Film",
+      "summary": "In the last eight years, Hellboy has been rebooted twice. Neither attempt has recaptured what made Guillermo del Toro’s movies work. The filmmaker adapted Mike Mignola’s Dark Horse Comics character for the big screen in 2004 with Ron Perlman as the s",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/06/Hellboy.png?w=1056",
+      "published": "2026-12-31T10:33:00Z"
+    },
+    {
+      "title": "Pragmata Director Says It's Up to the Player to Decide Whether to Accept Diana as a Real Person, Reveals His Stance",
+      "url": "https://www.ign.com/articles/pragmata-director-says-its-up-to-the-player-to-decide-whether-to-accept-diana-as-a-real-person-reveals-his-stance",
+      "source": "IGN",
+      "category": "Games",
+      "summary": "IGN interviews Pragmata director Cho Yonghee to get fresh details on the making of Capcom's new hit game, and reveals whether he accepts Diana as a real person.",
+      "image": "https://assets-prd.ignimgs.com/2026/05/07/ss-9699288b90d0aad320e998f107b59edd27e9ea61-1920x1080-1778147420246.jpg",
+      "published": "2026-12-31T10:14:53Z"
+    },
+    {
+      "title": "Is Harry Potter Episode 3 on Tonight? HBO’s Full Season 1 Release Schedule Revealed",
+      "url": "https://comicbook.com/tv-shows/news/is-harry-potter-episode-3-on-tonight-hbos-full-season-1-release-schedule-revealed/",
+      "source": "ComicBook.com",
+      "category": "Comics",
+      "summary": "HBO HBO’s Harry Potter TV reboot is a smashing success, at least in terms of viewership ratings. The series had nearly 50 million viewers worldwide in just the first three days of release on HBO and HBO Max platforms, and the buzz on social media has",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Harry-Potter-Episode-3-Release-Date-Time-TV-Streaming-How-to-Watch.jpg?w=1056",
+      "published": "2026-12-31T10:00:00Z"
+    },
     {
       "title": "5 Best Sci-fi Movies of 2026 That Aren’t Part of a Franchise At All",
       "url": "https://comicbook.com/movies/list/5-best-sci-fi-movies-of-2026-that-arent-part-of-a-franchise-at-all/",
@@ -115,7 +506,7 @@
       "url": "https://comicbook.com/comics/news/this-x-men-comic-nearly-turned-one-of-marvels-biggest-names-into-one-of-its-biggest-failures/",
       "source": "ComicBook.com",
       "category": "Comics",
-      "summary": "Image Courtesy of Marvel Comics In 1970, Marvel decided to cancel X-Men after sixty-six issues and years of declining sales. X-Men #66, currently at auction through Heritage in 9.6-graded Near-Mint condition, marked the end of this original run. Whil",
+      "summary": "Image Courtesy of Marvel Comics In 1970, Marvel canceled X-Men after sixty-six issues and years of declining sales. X-Men #66, currently at auction through Heritage in 9.6-graded Near-Mint condition, marked the end of this original run. While the cha",
       "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/03/Founding-X-Men-Marvel-Comics.png?w=1056",
       "published": "2026-12-31T02:03:00Z"
     },
@@ -187,7 +578,7 @@
       "url": "https://comicbook.com/gaming/news/dragon-ball-fighterz-teased-to-get-major-new-update-in-2027/",
       "source": "ComicBook.com",
       "category": "Comics",
-      "summary": "Courtesy of Bandai Namco Few fighting games have caused as big of an impact on the genre as Dragon Ball FighterZ, to the point where it is even getting updates almost nine years after its launch. This 3v3 fighting game featuring iconic characters fro",
+      "summary": "Courtesy of Bandai Namco Few fighting games have caused as big an impact on the genre as Dragon Ball FighterZ, to the point where it is even getting updates almost nine years after its launch. This 3v3 fighting game featuring iconic characters from m",
       "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Dragon-Ball-FighterZ-Cooler-intro.jpg?w=1056",
       "published": "2026-12-31T00:11:11Z"
     },
@@ -214,7 +605,7 @@
       "url": "https://comicbook.com/collectibles/news/jack-kirby-had-a-bigger-impact-on-kenners-super-powers-line-than-you-might-realize/",
       "source": "ComicBook.com",
       "category": "Comics",
-      "summary": "There’s no denying that few comic book artists bear a greater influence over the medium than Jack Kirby. But beyond creating hundreds of heroes and villains for the Marvel and DC Universe alike, “the King” also left his mark on one of DC’s most iconi",
+      "summary": "There’s no denying that few comic book artists bear a greater influence over the medium than Jack Kirby. But beyond creating hundreds of heroes and villains for the Marvel and DC Universes alike, “the King” also left his mark on one of DC’s most icon",
       "image": "https://comicbook.com/wp-content/uploads/sites/4/2025/07/Jack-Kirbys-New-Gods.jpg?w=1056",
       "published": "2026-12-30T23:59:00Z"
     },
@@ -1800,398 +2191,6 @@
       "summary": "Comiket 109 drew about 140,000 visitors on its opening day at Tokyo Big Sight. The three-day winter event runs through December 31.",
       "image": "",
       "published": "2026-12-29T15:42:38Z"
-    },
-    {
-      "title": "Dragon Ball Super Remake Confirms 2027 Delay With Schedule Shake-Up",
-      "url": "https://comicbook.com/anime/news/dragon-ball-super-remake-confirms-2027-delay-with-schedule-shake-up/",
-      "source": "ComicBook.com",
-      "category": "Comics",
-      "summary": "©BIRD STUDIO/SHUEISHA, TOEI ANIMATION Dragon Ball Super: Beerus has officially kicked off its newly enhanced take on the Universe 6 saga, but it has now confirmed it’s going to be taking a brief break before returning with its next episode. Dragon Ba",
-      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Dragon-Ball-Super-Beerus-Universe-6-Saga.jpg?w=1056",
-      "published": "2026-12-29T15:39:33Z"
-    },
-    {
-      "title": "Warhammer: 40,000: Dark Heresy Gets New Release Date After Month-Long Delay Confirmation",
-      "url": "https://www.ign.com/articles/warhammer-40000-dark-heresy-gets-new-release-date-after-month-long-delay-confirmation",
-      "source": "IGN",
-      "category": "Games",
-      "summary": "Hotly anticipated cRPG Warhammer: 40,000: Dark Heresy suffers month-long delay.",
-      "image": "https://assets-prd.ignimgs.com/2026/12/29/screenshot-2026-12-29-153501-1798558511816.png",
-      "published": "2026-12-29T15:38:59Z"
-    },
-    {
-      "title": "DC Finally Remembered One of Its Wildest Teams and It’s Time to Bring Them Back",
-      "url": "https://comicbook.com/comics/feature/dc-finally-remembered-one-of-its-wildest-teams-and-its-time-to-bring-them-back/",
-      "source": "ComicBook.com",
-      "category": "Comics",
-      "summary": "Image Courtesy of DC Comics DC Comics has created some of the greatest superteams in comic history. In fact, if it wasn’t for DC, there’s a good chance it would have been years before we got one. We all know the Justice League, Suicide Squad, and the",
-      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/11/The-Seven-Soldiers-of-Victory-by-Todd-Nauck.jpg?w=1056",
-      "published": "2026-12-29T15:34:00Z"
-    },
-    {
-      "title": "Silent Hill Boss Teases Multiple New Games Are in the Works",
-      "url": "https://comicbook.com/gaming/news/silent-hill-games-future-konami-tease/",
-      "source": "ComicBook.com",
-      "category": "Comics",
-      "summary": "One of the leads in charge of the Silent Hill franchise at Konami has teased that multiple new games in the series are currently in the works. Over the past few years, Silent Hill has seen a massive revival thanks to the successive releases of Silent",
-      "image": "https://comicbook.com/wp-content/uploads/sites/4/2024/11/silent-hill-2-1.png?w=1056",
-      "published": "2026-12-29T15:33:40Z"
-    },
-    {
-      "title": "'Make the Fighting Like GTA 6 and Def Jam Vendetta' — Soulja Boy Is Vibe Coding His Own Official AI Video Game",
-      "url": "https://www.ign.com/articles/soulja-boy-vibecode-livestream-rockstar",
-      "source": "IGN",
-      "category": "Games",
-      "summary": "Days after getting out of jail, Soulja Boy has started vibe coding his own official AI video game — typing prompts that ask for elements lifted straight from GTA 6.",
-      "image": "https://assets-prd.ignimgs.com/2026/12/29/gettyimages-2311110229-1798555332752.jpg",
-      "published": "2026-12-29T15:20:13Z"
-    },
-    {
-      "title": "Chiikawa Becomes Japan's 7th Highest-Grossing Anime Film of All Time, Nears 20 Billion Yen",
-      "url": "https://animecorner.me/chiikawa-movie-nears-20-billion-yen-at-japanese-box-office/",
-      "source": "Anime Corner",
-      "category": "Anime",
-      "summary": "Chiikawa has overtaken Howl’s Moving Castle to rank seventh among anime films and 11th overall at the Japanese box office.",
-      "image": "",
-      "published": "2026-12-29T15:10:04Z"
-    },
-    {
-      "title": "Chainsaw Man’s Controversial Ending Has Earned It a Major 2026 Manga Award",
-      "url": "https://comicbook.com/anime/feature/chainsaw-mans-controversial-ending-has-earned-it-a-major-2026-manga-award/",
-      "source": "ComicBook.com",
-      "category": "Manga",
-      "summary": "As the year comes to an end, Shueisha’s Manga Plus has revealed its 2026 highlights, and Chainsaw Man is featured in a category it may not deserve. While anime are celebrated through various award ceremonies, Shueisha’s Manga Plus is one of the most ",
-      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Chainsaw-Mans-Controversial-Ending-Has-Earned-It-a-Major-2026-Manga-Award.jpg?w=1056",
-      "published": "2026-12-29T15:10:00Z"
-    },
-    {
-      "title": "GTA 6 Is an Entirely Different World When You Explore It on Foot",
-      "url": "https://www.ign.com/articles/gta-6-is-an-entirely-different-world-when-you-explore-it-on-foot",
-      "source": "IGN",
-      "category": "Games",
-      "summary": "The world of GTA 6 is amazing, but exploring Leonida and Vice City exclusively on foot reveals all the incredible details that you miss when driving at 100mph.",
-      "image": "https://assets-prd.ignimgs.com/2026/12/18/gta-6-on-foot-1797610205345.jpg",
-      "published": "2026-12-29T15:00:00Z"
-    },
-    {
-      "title": "2026 was an all-timer year for classic games, including some that seemed totally dead",
-      "url": "https://www.pcgamer.com/games/2026-was-an-all-timer-year-for-classic-games-including-some-that-seemed-totally-dead/",
-      "source": "PC Gamer",
-      "category": "Games",
-      "summary": "What's old is new again.",
-      "image": "https://cdn.mos.cms.futurecdn.net/52doqrMZSYLBcJKSYCCUSM-1920-80.jpg",
-      "published": "2026-12-29T15:00:00Z"
-    },
-    {
-      "title": "3 Forgotten ‘80s Movies That Actually Sound Fake in 2026",
-      "url": "https://comicbook.com/movies/list/3-forgotten-80s-movies-that-actually-sound-fake-in-2026/",
-      "source": "ComicBook.com",
-      "category": "Comics",
-      "summary": "As decades go, the 1980s was a wild one for entertainment. It was a decade where we got a huge selection of movies across just about every genre you can imagine, saw some absolute classics make their debut, and even saw some experimentation with the ",
-      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/the-peanut-butter-solution.jpg?w=1056",
-      "published": "2026-12-29T14:54:00Z"
-    },
-    {
-      "title": "Hot Topic Has Everything Ahsoka Fans Need to Prepare for the Season 2 Premiere",
-      "url": "https://comicbook.com/crate/crate-entertainment/news/hot-topic-ahsoka-merch/",
-      "source": "ComicBook.com",
-      "category": "Comics",
-      "summary": "Season 2 of Ahsoka arrives on January 20, 2027. The series is part of Star Wars’ extended universe and it celebrates a powerful Jedi in the aftermath of the Clone Wars. We’d be remiss not to mention just how many powerful female characters are featur",
-      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/ahsoka-merch-season-2.jpg?w=1056",
-      "published": "2026-12-29T14:48:34Z"
-    },
-    {
-      "title": "I Finally Figured Out Why RDJ Is Doom, And It’s Going to Change One of Comics’ Greatest Scenes",
-      "url": "https://comicbook.com/movies/feature/i-finally-figured-out-why-rdj-is-doom-and-its-going-to-change-one-of-comics-greatest-scenes/",
-      "source": "ComicBook.com",
-      "category": "Comics",
-      "summary": "Avengers: Doomsday is the one thing that everyone is talking about right now. Sure, AI is taking over the world, and politics is always lively, but Avengers: Doomsday has monopolized the news cycle, which goes to show you just how important Marvel ha",
-      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Dolby-Doomsday-doctor-doom.jpg?w=1056",
-      "published": "2026-12-29T14:12:00Z"
-    },
-    {
-      "title": "Mugendai MewType Releases “KEEP ON” Music Video",
-      "url": "https://animecorner.me/mugendai-mewtype-releases-keep-on-music-video/",
-      "source": "Anime Corner",
-      "category": "Anime",
-      "summary": "Mugendai MewType released a music video for their song “mugamuchu” on Tuesday. The song…",
-      "image": "",
-      "published": "2026-12-29T14:08:42Z"
-    },
-    {
-      "title": "PC Gamer Hardware Awards: The best VR headset of 2026 is... the Steam Frame",
-      "url": "https://www.pcgamer.com/hardware/vr-hardware/pc-gamer-hardware-awards-the-best-vr-headset-of-2026-is-the-steam-frame/",
-      "source": "PC Gamer",
-      "category": "Games",
-      "summary": "Its greatest achievement is taking the hassle out of virtual reality.",
-      "image": "https://cdn.mos.cms.futurecdn.net/sQm2j4mxgdmFJDcFd94i3U-1920-80.png",
-      "published": "2026-12-29T14:00:00Z"
-    },
-    {
-      "title": "Having correctly predicted every beat of PC gaming in 2026* I am once more using my prophetic powers to manifest a banging 2027",
-      "url": "https://www.pcgamer.com/hardware/having-correctly-predicted-every-beat-of-pc-gaming-in-2026-i-am-once-more-using-my-prophetic-powers-to-manifest-a-banging-2027/",
-      "source": "PC Gamer",
-      "category": "Games",
-      "summary": "*in private, off-the-record conversations only.",
-      "image": "https://cdn.mos.cms.futurecdn.net/vQ5Ey7aPB7EvPNAj3wLaBS-1920-80.png",
-      "published": "2026-12-29T14:00:00Z"
-    },
-    {
-      "title": "GTA 6 Andy Actor Says Rockstar Put Up Posters Warning the Cast Not to Take Pictures, but Someone Did Anyway",
-      "url": "https://www.ign.com/articles/gta-6-andy-actor-details-rockstars-strict-nda",
-      "source": "IGN",
-      "category": "Games",
-      "summary": "Mallory Wu, who played Lucia’s longterm bestie, Andy, in GTA 6, has opened up about what the cast was and wasn't allowed to do, and in the process revealed that Rockstar had to send a reminder to the actors after someone broke NDA.",
-      "image": "https://assets-prd.ignimgs.com/2026/12/29/andy-1798551341323.png",
-      "published": "2026-12-29T13:49:33Z"
-    },
-    {
-      "title": "5 Times Ultron Went Darker Than Anything He Did in the MCU, Including One Time He Conquered the World",
-      "url": "https://comicbook.com/comics/list/5-times-ultron-went-darker-than-anything-he-did-in-the-mcu-including-one-time-he-conquered-the-world/",
-      "source": "ComicBook.com",
-      "category": "Comics",
-      "summary": "Image Courtesy of Marvel Comics Ultron has done some terrible things in the Marvel Cinematic Universe. He killed countless people in Sokovia, which caused the Sokovia Accords to be put into effect. He returned in VisionQuest, and he proved to be as u",
-      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/04/Ultron.jpg?w=1056",
-      "published": "2026-12-29T13:29:00Z"
-    },
-    {
-      "title": "PC Gamer survival sicko Christopher Livingston's top 10 games of the year",
-      "url": "https://www.pcgamer.com/games/pc-gamer-survival-dweeb-christopher-livingstons-top-10-games-of-the-year/",
-      "source": "PC Gamer",
-      "category": "Games",
-      "summary": "Note that not all of them came out in 2026, most of them aren't actually in the survival genre, and a couple aren't even videogames.",
-      "image": "https://cdn.mos.cms.futurecdn.net/DHoFddxz7m3fdEhSoU8537-1920-80.jpg",
-      "published": "2026-12-29T13:00:00Z"
-    },
-    {
-      "title": "3 Sci-Fi TV Shows From 2026 That Changed the Genre in Exciting Ways",
-      "url": "https://comicbook.com/tv-shows/list/3-sci-fi-tv-shows-from-2026-that-changed-the-genre-in-exciting-ways/",
-      "source": "ComicBook.com",
-      "category": "Comics",
-      "summary": "We’re nearing the end of 2026, and it’s not so easy anymore to find a sci-fi story that does something different. The genre has been explored so extensively, covering space travel, AI, dystopias, alternate realities, and so many other things from so ",
-      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/star-city-tv-series.jpg?w=1056",
-      "published": "2026-12-29T12:46:00Z"
-    },
-    {
-      "title": "Cole Young Actor Suggests Mortal Kombat 3 News Is Coming Early 2027, Teases 'A Lot of New Characters'",
-      "url": "https://www.ign.com/articles/mortal-kombat-3-movie-script-finishes-reveal-2027",
-      "source": "IGN",
-      "category": "Film",
-      "summary": "We may have just got our first confirmation that Mortal Kombat 3 is happening, following a debate around the performance of the second film earlier this year.",
-      "image": "https://assets-prd.ignimgs.com/2026/03/10/mortal-kombat-movie-1773158639741.png",
-      "published": "2026-12-29T12:29:54Z"
-    },
-    {
-      "title": "Marvel Ruled Out Miles Morales for Secret Wars, But His MCU Debut Could Be Much Bigger",
-      "url": "https://comicbook.com/movies/feature/marvel-ruled-out-miles-morales-for-secret-wars-but-his-mcu-debut-could-be-much-bigger/",
-      "source": "ComicBook.com",
-      "category": "Comics",
-      "summary": "Now, Marvel fans will tell you they’ve been waiting for Miles Morales to hit the big screen for a long time. We’ve seen him in animated form leaping around New York, taking on some of the deadliest threats the Spider-Verse has to offer, and showing t",
-      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/miles-morales.jpg?w=1056",
-      "published": "2026-12-29T12:05:00Z"
-    },
-    {
-      "title": "PC Gamer Hardware Awards: The best gaming mouse of 2026 is... the Razer Viper V4 Pro",
-      "url": "https://www.pcgamer.com/hardware/gaming-mice/pc-gamer-hardware-awards-the-best-gaming-mouse-of-2026-is-the-razer-viper-v4-pro/",
-      "source": "PC Gamer",
-      "category": "Games",
-      "summary": "There are plenty of contenders for the best gaming mouse released this year, but this Razer one is almost flawless.",
-      "image": "https://cdn.mos.cms.futurecdn.net/4qjbkPSeRAALzmWpRbFwB7-1920-80.png",
-      "published": "2026-12-29T12:00:00Z"
-    },
-    {
-      "title": "The Guy She Was Interested In Wasn't a Guy at All Voted Most Anticipated Anime of Winter 2027",
-      "url": "https://animecorner.me/the-guy-she-was-interested-in-wasnt-a-guy-at-all-voted-most-anticipated-anime-of-winter-2027/",
-      "source": "Anime Corner",
-      "category": "Anime",
-      "summary": "The Guy She Was Interested In Wasn’t a Guy at All took 4.95% of the votes, narrowly beating Mashle Season 3 in our Winter 2027 poll.",
-      "image": "",
-      "published": "2026-12-29T11:43:36Z"
-    },
-    {
-      "title": "Cailee Spaeny Calls Elden Ring Movie 'Lynchian' and Compares the Game to a Hieronymous Bosch Painting",
-      "url": "https://www.ign.com/articles/cailee-spaeny-calls-elden-ring-movie-lynchian",
-      "source": "IGN",
-      "category": "Film",
-      "summary": "Cailee Spaeny (Beef Season 2) recently spoke about her long-running working relationship with Alex Garland, the director behind the upcoming Elden Ring movie.",
-      "image": "https://assets-prd.ignimgs.com/2026/04/22/ss-943bf6fe62352757d9070c1d33e50b92fe8539f1-1920x1080-1776850266688.jpg",
-      "published": "2026-12-29T11:42:54Z"
-    },
-    {
-      "title": "Fresh Pokémon Winds and Waves Leak Sparks Debate About Combat System Despite Appearing to Come From a Years Old Build",
-      "url": "https://www.ign.com/articles/pokemon-winds-and-waves-gameplay-leak-controversy",
-      "source": "IGN",
-      "category": "Games",
-      "summary": "Pokémon fans are reacting to fresh Winds and Waves leaks that were shared online over the holidays, although they revolve around an old build of the game.",
-      "image": "https://assets-prd.ignimgs.com/2026/12/29/pokemonwindswaves-15-1798543760644.jpg",
-      "published": "2026-12-29T11:34:51Z"
-    },
-    {
-      "title": "5 Great 2026 Movies That You Missed, And How to Catch Up Before the New Year",
-      "url": "https://comicbook.com/movies/list/5-great-2026-movies-that-you-missed-and-how-to-catch-up-before-the-new-year/",
-      "source": "ComicBook.com",
-      "category": "Comics",
-      "summary": "Courtesy of Dreamworks Animation 2027 is right around the corner, and with it comes awards season, where the Critics Choice Awards, Golden Globes, and Oscars, among others, are all handed out. People are carving out the time to watch some of the best",
-      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/06/Forgotten-Island-Dreamworks-Animation-Movie.jpg?w=1056",
-      "published": "2026-12-29T11:24:00Z"
-    },
-    {
-      "title": "Astartes 2 Was the Most Anticipated Warhammer 40,000 Animation of All Time, So Why Did It Fall So Flat?",
-      "url": "https://www.ign.com/articles/astartes-2-was-the-most-anticipated-warhammer-40000-animation-of-all-time-so-why-did-it-fall-so-flat",
-      "source": "IGN",
-      "category": "Games",
-      "summary": "Astartes 2 was the most anticipated Warhammer 40,000 animation of all time, so why did it fall so flat?",
-      "image": "https://assets-prd.ignimgs.com/2026/12/29/astartes-2-main-1798540930541.jpg",
-      "published": "2026-12-29T11:01:16Z"
-    },
-    {
-      "title": "Ace of the Diamond Act II Season 2 Ends, Brings Anime to 203 Episodes",
-      "url": "https://animecorner.me/ace-of-the-diamond-act-ii-season-2-finale/",
-      "source": "Anime Corner",
-      "category": "Anime",
-      "summary": "Ace of the Diamond Act II Season 2 concludes with Episode 25, bringing the TV anime to 203 episodes since its October 2013 debut.",
-      "image": "",
-      "published": "2026-12-29T11:00:02Z"
-    },
-    {
-      "title": "24 Years Later, Guy Pearce’s Underrated Adventure Movie Is Still the Gold Standard for Book Adaptations",
-      "url": "https://comicbook.com/movies/feature/24-years-later-guy-pearces-underrated-adventure-movie-is-still-the-gold-standard-for-book-adaptations/",
-      "source": "ComicBook.com",
-      "category": "Film",
-      "summary": "One of the best adventure films of the 2000s took quite a few liberties with the work of one of literature’s most adapted authors. The novels of Alexandre Dumas have inspired more than 250 film and television adaptations. Filmmakers have been reinter",
-      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Count-of-Monte-Cristo-Guy-Pearce.jpg?w=1056",
-      "published": "2026-12-29T10:42:00Z"
-    },
-    {
-      "title": "'I Took One Picture' — GTA 6 Cal Actor Bobby Moynihan Says He Was Told to Delete Mocap Selfie",
-      "url": "https://www.ign.com/articles/gta-6-cal-actor-delete-mocap-selfie-rockstar",
-      "source": "IGN",
-      "category": "Games",
-      "summary": "Cal Hampton actor Bobby Moynihan says Rockstar told him to delete a selfie he took while wearing a motion bodysuit. He had taken the photo while working on the game, but waited until GTA 6 was out before sharing it online.",
-      "image": "https://assets-prd.ignimgs.com/2026/11/18/g-blog-6-1795002008156.jpg",
-      "published": "2026-12-29T10:18:43Z"
-    },
-    {
-      "title": "'Ippon' Again! Creator Yu Muraoka Launches Lacrosse Manga",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-29/ippon-again-creator-yu-muraoka-launches-lacrosse-manga/.245328",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "summary": "Hoshikuzu Cross launches on January 10",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g59/cms/news.10/245328/mangaone.jpg",
-      "published": "2026-12-29T10:12:23Z",
-      "image_source": "Anime News Network"
-    },
-    {
-      "title": "Nia Liston: The Merciless Maiden Anime's New Video Reveals More Cast, New Theme Songs",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-29/nia-liston-the-merciless-maiden-anime-new-video-reveals-more-cast-new-theme-songs/.245329",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "summary": "Ryōta Ōsaka, Jun Kasama, Mariya Ise, Daisuke Hirakawa join cast in 2nd part",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHG/youtube/ndF0QGmMMnc.jpg",
-      "published": "2026-12-29T10:10:53Z",
-      "image_source": "Anime News Network"
-    },
-    {
-      "title": "Yū Ōhashi, Teito Yuzuriha to Launch Topman Manga on January 12",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-29/yu-ohashi-teito-yuzuriha-to-launch-topman-manga-on-january-12/.245327",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "summary": "Manga about legendary hitman forced to topple corrupt government",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gNP/cms/news.10/245327/topman02.jpg",
-      "published": "2026-12-29T10:01:46Z",
-      "image_source": "Anime News Network"
-    },
-    {
-      "title": "Star-Lord Could Have a Secret Advantage Against Doctor Doom in Avengers: Secret Wars",
-      "url": "https://comicbook.com/movies/feature/star-lord-could-have-a-secret-advantage-against-doctor-doom-in-avengers-secret-wars/",
-      "source": "ComicBook.com",
-      "category": "Comics",
-      "summary": "Doom may have the intellect to reshape reality in his image, but he’ll face challenges in ensuring that his new world is accepted. To do so, he’ll have to prevent the people of Battleworld from remembering the reality that existed before and becoming",
-      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/04/Marvels-Guardians-of-the-Galaxy-Star-Lord-1.jpg?w=1056",
-      "published": "2026-12-29T10:01:00Z"
-    },
-    {
-      "title": "Silent Hill f Manga About Fox Mask Delayed to February 2027",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-29/silent-hill-f-manga-about-fox-mask-delayed-to-february-2027/.245326",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "summary": "Manga originally slated for late 2026",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH3/cms/news.9/241785/hrw1gq3buaa976m.jpg",
-      "published": "2026-12-29T09:38:53Z",
-      "image_source": "Anime News Network"
-    },
-    {
-      "title": "4 90s Sci-Fi Shows That Started Bad And Only Got Better With Time",
-      "url": "https://comicbook.com/tv-shows/list/4-90s-sci-fi-shows-that-started-bad-and-only-got-better-with-time/",
-      "source": "ComicBook.com",
-      "category": "Comics",
-      "summary": "The ’90s weren’t exactly the Golden Age of TV that we would get in the ’00s, but there were still a lot of great shows, including some brilliant sci-fi. We came into the decade with Star Trek: The Next Generation bringing the genre back into living r",
-      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/02/Star-Trek-Deep-Space-Nine-Cast.jpg?w=1056",
-      "published": "2026-12-29T09:20:00Z"
-    },
-    {
-      "title": "Marvel’s Blade Reboot Could Solve Two of the MCU’s Biggest Problems With One X-Men Character",
-      "url": "https://comicbook.com/movies/feature/marvels-blade-reboot-could-solve-two-of-the-mcus-biggest-problems-with-one-x-men-character/",
-      "source": "ComicBook.com",
-      "category": "Comics",
-      "summary": "Image Courtesy of New Line Cinema Marvel Studios should take a page from one of the most entertaining X-Men comics of the 21st century for its long-gestating Blade reboot. The future of Mahershala Ali’s involvement in the Marvel Cinematic Universe se",
-      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/08/Blade-delivers-a-one-liner.jpg?w=1056",
-      "published": "2026-12-29T08:40:00Z"
-    },
-    {
-      "title": "Under Ninja Manga to Enter Final Arc in March After 3-Month Hiatus",
-      "url": "https://animecorner.me/under-ninja-manga-to-enter-final-arc-in-march-after-3-month-hiatus/",
-      "source": "Anime Corner",
-      "category": "Manga",
-      "summary": "Kengo Hanazawa’s Under Ninja manga will take a break ahead of its final arc, which is scheduled to begin on March 29, 2027.",
-      "image": "",
-      "published": "2026-12-29T06:28:21Z"
-    },
-    {
-      "title": "The Apothecary Diaries Cover Prompts CanCam's First-Ever Reprint for an Anime or Manga Collaboration",
-      "url": "https://animecorner.me/the-apothecary-diaries-cancam-issue-reprint/",
-      "source": "Anime Corner",
-      "category": "Anime",
-      "summary": "CanCam’s special edition with Maomao and Jinshi on the cover is getting a reprint after selling out at many stores in Japan.",
-      "image": "",
-      "published": "2026-12-29T06:11:00Z"
-    },
-    {
-      "title": "Moriarty the Patriot Manga Takes 1-Issue Break",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-29/moriarty-the-patriot-manga-takes-1-issue-break/.245303",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "summary": "Series returns on February 4",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gK2/cms/news.7/212945/moriarty.jpg.png.jpg",
-      "published": "2026-12-29T05:00:00Z",
-      "image_source": "Anime News Network"
-    },
-    {
-      "title": "The Apothecary Diaries Movie Tops 2.8 Billion Yen in 17 Days in Japan",
-      "url": "https://animecorner.me/the-apothecary-diaries-movie-tops-2-8-billion-yen-in-17-days-in-japan/",
-      "source": "Anime Corner",
-      "category": "Anime",
-      "summary": "The Apothecary Diaries’ first movie has sold over 1.91 million tickets in Japan since its December 11 premiere.",
-      "image": "",
-      "published": "2026-12-29T04:58:20Z"
-    },
-    {
-      "title": "Horror Manga Creator Hideshi Hino Dies at 80",
-      "url": "https://animecorner.me/horror-manga-creator-hideshi-hino-dies-at-80/",
-      "source": "Anime Corner",
-      "category": "Manga",
-      "summary": "Hideshi Hino, the horror manga creator behind Panorama of Hell and Zoroku’s Strange Disease, died on December 21 at the age of 80.",
-      "image": "",
-      "published": "2026-12-29T04:57:06Z"
-    },
-    {
-      "title": "Sunrise on the Reaping Just Released The Hunger Games Prequel’s Most Important Deleted Scene & Fans Are Demanding a Rerelease",
-      "url": "https://comicbook.com/movies/news/sunrise-on-the-reaping-just-released-the-hunger-games-prequels-most-important-deleted-scene-fans-are-demanding-a-rerelease/",
-      "source": "ComicBook.com",
-      "category": "Comics",
-      "summary": "More than a month after The Hunger Games: Sunrise on the Reaping hit theaters, Lionsgate has shared a major deleted scene from the film, and Hunger Games fans are now demanding that the movie get an extended rerelease. Sunrise on the Reaping marks th",
-      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/07/the-hunger-games-sunrise-on-the-reaping-haymitch.jpg?w=1056",
-      "published": "2026-12-29T04:54:11Z"
     }
   ]
 }
