@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-30T23:38:32.991777+00:00",
+  "updated": "2026-12-31T01:01:33.009260+00:00",
   "posts": [
+    {
+      "url": "https://bsky.app/profile/did:plc:xwqgusybtrpm67tcwqdfmzvy/post/3n5wew2ftdc2h",
+      "text": "Cut content from GTA 6 may make a return in future DLC expansions, so players are digging for clues and even making maps of what Leonida could have looked like. https://bit.ly/4uoenAT",
+      "author": "IGN",
+      "handle": "ign.com",
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:xwqgusybtrpm67tcwqdfmzvy/bafkreifjtza52etlgjuek5iuqwi7j7izlxuanffvizj2ry5s5g4dbh47ju",
+      "label": "REPORTED",
+      "language": "en",
+      "published": "2026-12-31T00:01:01.38303876Z",
+      "platform": "Bluesky"
+    },
+    {
+      "url": "https://bsky.app/profile/did:plc:qap6gpor3iaifteqmkmqvklu/post/3n5wechneam27",
+      "text": "Quiz: How Well Do You Remember 2026? Nintendo Life's Gaming Quiz Of The Year (Repost)",
+      "author": "Nintendo Life",
+      "handle": "nintendolife.com",
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:qap6gpor3iaifteqmkmqvklu/bafkreiambaj5uraw3xnds2zqjjobp6c6eitl53z37sct2mzmh2nt35qfce",
+      "label": "REPORTED",
+      "language": "en",
+      "published": "2026-12-30T23:50:02+00:00",
+      "platform": "Bluesky"
+    },
     {
       "url": "https://bsky.app/profile/did:plc:xwqgusybtrpm67tcwqdfmzvy/post/3n5wbksayk72i",
       "text": "From superhero shows to video game adaptations, Prime Video's lineup includes the return of Invincible and the premiere of Tomb Raider starring Sophie Turner.\n\nCheck out all the series coming to Prime Video: https://bit.ly/4DohX2h",
@@ -857,28 +879,6 @@
       "label": "REPORTED",
       "language": "en",
       "published": "2026-12-28T11:00:05Z",
-      "platform": "Bluesky"
-    },
-    {
-      "url": "https://bsky.app/profile/did:plc:qap6gpor3iaifteqmkmqvklu/post/3n5pxrvbmel2z",
-      "text": "Star Wars: Knights Of The Old Republic Remake Dev Says It Would Be Interested In Reviving Mass Effect (Repost)",
-      "author": "Nintendo Life",
-      "handle": "nintendolife.com",
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:qap6gpor3iaifteqmkmqvklu/bafkreiambaj5uraw3xnds2zqjjobp6c6eitl53z37sct2mzmh2nt35qfce",
-      "label": "REPORTED",
-      "language": "en",
-      "published": "2026-12-28T10:50:03+00:00",
-      "platform": "Bluesky"
-    },
-    {
-      "url": "https://bsky.app/profile/did:plc:xwqgusybtrpm67tcwqdfmzvy/post/3n5poc62g7j2i",
-      "text": "Modders behind the Game of Thrones, Elder Scrolls, and Dragon Age overhauls for Crusader Kings 3 totally reject AI after Paradox's latest controversy. https://t.co/Nbu1IJEPGx",
-      "author": "IGN",
-      "handle": "ign.com",
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:xwqgusybtrpm67tcwqdfmzvy/bafkreifjtza52etlgjuek5iuqwi7j7izlxuanffvizj2ry5s5g4dbh47ju",
-      "label": "REPORTED",
-      "language": "en",
-      "published": "2026-12-28T08:00:13.371734763Z",
       "platform": "Bluesky"
     }
   ]
